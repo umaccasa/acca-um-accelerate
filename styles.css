@@ -82,6 +82,19 @@ code {
   text-decoration: none;
 }
 
+.brand-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.brand-logo-footer {
+  background: #ffffff;
+  padding: 4px;
+}
+
 .acca-mark {
   display: grid;
   place-items: center;

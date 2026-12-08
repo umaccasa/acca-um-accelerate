@@ -468,6 +468,35 @@ code {
   gap: 10px;
 }
 
+.letter-card-pending {
+  background: #fafafa;
+  border-style: dashed;
+}
+
+.cohort-badge-muted {
+  background: #525866;
+}
+
+.status-pill-pending {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #6b4b00;
+  background: #fff8eb;
+  border: 1px solid #f7d99c;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.letter-pending-note {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  line-height: 1.45;
+}
+
 .notice-banner {
   margin-top: 24px;
   padding: 14px 18px;
